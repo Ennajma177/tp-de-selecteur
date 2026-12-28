@@ -1,6 +1,18 @@
-/* Feuille de style additionnelle : style3.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+a[href^="tel"] {
+  color : green;
 }
-*/
+a[href^="mailto"] {
+  color : pink;
+}
+a[href$="pdf"] {
+   color : blue;
+}
+a[href*="pdf"] {
+  color : green;
+}
+a[href*="urgence"] {
+   color : pink;
+}
+[titel] {
+  
+}
