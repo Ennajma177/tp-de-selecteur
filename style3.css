@@ -14,5 +14,8 @@ a[href*="urgence"] {
    color : pink;
 }
 [titel] {
+ color: pink; 
+}
+[data-etat~="critique"] {
   
 }
