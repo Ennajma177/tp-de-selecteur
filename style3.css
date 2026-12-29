@@ -17,5 +17,22 @@ a[href*="urgence"] {
  color: pink; 
 }
 [data-etat~="critique"] {
-  
+  font-size: 28px; 
 }
+c {
+  color: gray;
+  font-size: 28px; 
+}
+[lang|="ar"] {
+  direction: rtl; 
+  text-align: center; 
+}
+input[type="number"] {
+  border-radius: 50px;
+  background: pink;
+}
+input[type="text"] {
+  border-radius: 50px;
+  background: pink;
+}
+
